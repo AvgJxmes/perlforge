@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PerlForge: Perl Studio</title>
+<meta name="description" content="A local-first Perl development studio for iPhone and iPad by independent developer James Sun.">
+<style>
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0b1220;color:#e8eef7}
+  main{max-width:760px;margin:0 auto;padding:48px 24px 64px}
+  h1{font-size:40px;margin:0 0 8px} .tag{color:#67e8f9;font-size:19px;margin:0 0 32px}
+  h2{margin:36px 0 10px;font-size:22px} p,li{line-height:1.65;color:#c3cede}
+  a{color:#67e8f9} .card{background:#121c2e;border:1px solid #22334d;border-radius:16px;padding:20px 24px;margin:16px 0}
+  footer{margin-top:48px;color:#7d8aa0;font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>PerlForge: Perl Studio</h1>
+<p class="tag">A local-first Perl development studio for iPhone and iPad.</p>
+<p>PerlForge helps Perl developers write, review, organise and safely improve Perl projects on iOS — without sending their code anywhere by default. Developed by James Sun, an independent iOS developer.</p>
+<div class="card"><h2 style="margin-top:0">What it does</h2>
+<ul>
+<li>Local workspaces and projects with isolated, on-device storage</li>
+<li>A touch-first Perl editor: highlighting, line numbers, search and replace, undo/redo, tabs</li>
+<li>Deterministic static pattern audit and project outline — static evidence only, never proof code runs</li>
+<li>Optional AI assistance presented as reviewable diffs, applied only with explicit approval after a snapshot</li>
+<li>Protected versions with compare and restore, plus folder/ZIP import and export</li>
+</ul></div>
+<h2>An honest limitation</h2>
+<p>iOS cannot run a Perl interpreter inside the app, and PerlForge does not pretend otherwise. Syntax checks, tests and benchmarks are not executed on-device in release 1.0, and unexecuted code is never marked as passed. Secure execution through a separate backend is planned for a later release.</p>
+<h2>AI and Sign in with ChatGPT</h2>
+<p>PerlForge offers a built-in AI option and bring-your-own-key support for official provider APIs, including OpenAI's API. Keys stay in the iOS Keychain, and API billing is separate from any ChatGPT subscription.</p>
+<p><strong>Sign in with ChatGPT is currently shown as unavailable in the app.</strong> OpenAI has not yet approved PerlForge for ChatGPT sign-in or ChatGPT plan use, so the app does not simulate sign-in, ask for a password, or use unofficial authentication. If approved in future, sign-in would use only OpenAI's official browser authorization.</p>
+<h2>Privacy</h2>
+<p>Local-first storage, Keychain credentials, workspace isolation, and network AI calls only for a provider you choose, after consent, with optional redaction of sensitive values first.</p>
+<p>Public page: <a href="https://github.com/AvgJxmes/perlforge">github.com/AvgJxmes/perlforge</a></p>
+<footer>© James Sun. PerlForge is an independent product, not affiliated with the Perl Foundation or OpenAI. Status: version 1.0.0 in TestFlight testing and App Store submission preparation.</footer>
+</main>
+</body>
+</html>
